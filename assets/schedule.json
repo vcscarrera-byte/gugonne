@@ -1,0 +1,369 @@
+{
+  "event": {
+    "id": "gu-gonne-2026",
+    "name": "III Simpósio GU GONNE 2026",
+    "venue": "Wish Hotel da Bahia",
+    "city": "Salvador, BA",
+    "dates": ["2026-03-06", "2026-03-07"],
+    "room": "Sala Principal",
+    "timezone": "America/Bahia"
+  },
+  "blocks": [
+    {
+      "id": "2026-03-06-sex-tarde",
+      "label": "Sexta-feira (14h–18h)",
+      "date": "2026-03-06",
+      "start": "14:00",
+      "end": "18:00",
+      "dayTitle": "Dia 1 – Próstata e bexiga",
+      "coordinator": "TBD",
+      "moderator": "TBD",
+      "notes": "Tema urologia (tópicos possíveis): biópsia transperineal, escore de risco poligênico no screening, RM próstata, PET PSMA no estadiamento; vigilância no risco intermediário; vigilância no paciente BRCA2 mutado, prostatectomia radical.",
+      "sessions": [
+        {
+          "id": "d1-1400-abertura",
+          "start": "14:00",
+          "end": "14:10",
+          "durationMin": 10,
+          "type": "Abertura",
+          "title": "Abertura",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1410-sbu-prostata-1",
+          "start": "14:10",
+          "end": "14:20",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1420-sbu-prostata-2",
+          "start": "14:20",
+          "end": "14:30",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1430-sbu-prostata-3",
+          "start": "14:30",
+          "end": "14:40",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1440-sbu-prostata-4",
+          "start": "14:40",
+          "end": "14:50",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1450-sbu-prostata-5",
+          "start": "14:50",
+          "end": "15:00",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1500-discussao-1",
+          "start": "15:00",
+          "end": "15:20",
+          "durationMin": 20,
+          "type": "Discussão",
+          "title": "Discussão",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1520-rb-adt",
+          "start": "15:20",
+          "end": "15:30",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Recidiva bioquímica pós prostatectomia radical: intensificação de tratamento com ADT",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1530-rb-campo-rt",
+          "start": "15:30",
+          "end": "15:40",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Recidiva bioquímica pós prostatectomia radical: campo da radioterapia",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1540-lu-psma-evidencias",
+          "start": "15:40",
+          "end": "16:00",
+          "durationMin": 20,
+          "type": "Aula",
+          "title": "Tratamento com Lutécio-PSMA: evidências",
+          "speakers": [],
+          "sponsor": true,
+          "notes": "Possibilidade de aula patrocinada"
+        },
+        {
+          "id": "d1-1600-lu-psma-experiencia-mn",
+          "start": "16:00",
+          "end": "16:10",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tratamento com Lutécio-PSMA: experiência da medicina nuclear",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1610-coffee",
+          "start": "16:10",
+          "end": "16:30",
+          "durationMin": 20,
+          "type": "Intervalo",
+          "title": "Coffee break",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1630-sbu-bexiga-1",
+          "start": "16:30",
+          "end": "16:40",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Bexiga (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1640-sbu-bexiga-2",
+          "start": "16:40",
+          "end": "16:50",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Bexiga (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1650-niagara-perioperatorio",
+          "start": "16:50",
+          "end": "17:10",
+          "durationMin": 20,
+          "type": "Aula",
+          "title": "Tratamento perioperatório no câncer de bexiga músculo-invasivo (foco no NIAGARA trial)",
+          "speakers": [],
+          "sponsor": true,
+          "notes": "Possibilidade de aula patrocinada"
+        },
+        {
+          "id": "d1-1710-bexiga-avancado",
+          "start": "17:10",
+          "end": "17:20",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tratamento sistêmico do câncer de bexiga avançado",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1720-ia-produtividade",
+          "start": "17:20",
+          "end": "17:50",
+          "durationMin": 30,
+          "type": "Aula",
+          "title": "Como a inteligência artificial pode melhorar a nossa produtividade",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d1-1750-encerramento",
+          "start": "17:50",
+          "end": "18:00",
+          "durationMin": 10,
+          "type": "Encerramento",
+          "title": "Encerramento do dia",
+          "speakers": [],
+          "sponsor": false,
+          "notes": "Obs.: no DOCX consta '20’', mas o intervalo 17:50–18:00 corresponde a 10 minutos."
+        }
+      ]
+    },
+    {
+      "id": "2026-03-07-sab-manha",
+      "label": "Sábado (08h30–11h30)",
+      "date": "2026-03-07",
+      "start": "08:30",
+      "end": "11:30",
+      "dayTitle": "Dia 2 – Rim e próstata",
+      "coordinator": "TBD",
+      "moderator": "TBD",
+      "notes": "",
+      "sessions": [
+        {
+          "id": "d2-0830-cafe-abertura",
+          "start": "08:30",
+          "end": "09:00",
+          "durationMin": 30,
+          "type": "Abertura",
+          "title": "Café da manhã e abertura",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0900-sbu-rim-1",
+          "start": "09:00",
+          "end": "09:10",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Rim (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0910-sbu-rim-2",
+          "start": "09:10",
+          "end": "09:20",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Rim (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0920-sbu-rim-3",
+          "start": "09:20",
+          "end": "09:30",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Rim (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0930-sbu-prostata-trt",
+          "start": "09:30",
+          "end": "09:40",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tema urologia – Próstata: reposição hormonal (SBU)",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0940-casos-rb",
+          "start": "09:40",
+          "end": "09:50",
+          "durationMin": 10,
+          "type": "Discussão de casos",
+          "title": "Discussão de casos em recidiva bioquímica",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-0950-oligometastases",
+          "start": "09:50",
+          "end": "10:00",
+          "durationMin": 10,
+          "type": "Aula",
+          "title": "Tratamento de oligometástases em câncer de próstata",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-1000-coffee",
+          "start": "10:00",
+          "end": "10:30",
+          "durationMin": 30,
+          "type": "Intervalo",
+          "title": "Coffee break",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-1030-casos-oligo",
+          "start": "10:30",
+          "end": "10:40",
+          "durationMin": 10,
+          "type": "Discussão de casos",
+          "title": "Discussão de casos em oligometástases",
+          "speakers": [],
+          "sponsor": false,
+          "notes": "No DOCX aparece 'oligo metastáses' (mantido o sentido, ortografia ajustável)."
+        },
+        {
+          "id": "d2-1040-melhores-urologia",
+          "start": "10:40",
+          "end": "11:00",
+          "durationMin": 20,
+          "type": "Sessão",
+          "title": "Melhores trabalhos 2025 – Urologia",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-1100-melhores-oncologia",
+          "start": "11:00",
+          "end": "11:20",
+          "durationMin": 20,
+          "type": "Sessão",
+          "title": "Melhores trabalhos 2025 – Oncologia",
+          "speakers": [],
+          "sponsor": false,
+          "notes": ""
+        },
+        {
+          "id": "d2-1120-encerramento",
+          "start": "11:20",
+          "end": "11:30",
+          "durationMin": 10,
+          "type": "Encerramento",
+          "title": "Encerramento",
+          "speakers": [],
+          "sponsor": false,
+          "notes": "No DOCX aparece '20’', mas o intervalo 11:20–11:30 corresponde a 10 minutos."
+        }
+      ]
+    }
+  ]
+}

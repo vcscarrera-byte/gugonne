@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921375011874",
+    "project_id": "gonneapp",
+    "storage_bucket": "gonneapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921375011874:android:f859fa9db3aa476555467b",
+        "android_client_info": {
+          "package_name": "com.example.simposio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3dQU2-vqqdaIN1nViRh-CtF_-UwAmHKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

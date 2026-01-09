@@ -1,0 +1,164 @@
+{
+  "quiz": {
+    "id": "gu-gonne-2026",
+    "title": "Quiz Científico – GU GONNE 2026",
+    "timeLimitSeconds": 40,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "pointsPerCorrect": 10,
+    "penaltyPerWrong": 0,
+    "showExplanation": true
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "Próstata – mCSPC",
+      "difficulty": "medium",
+      "vignette": "Homem de 66 anos, ECOG 0, Gleason 4+5=9, PSA 78 ng/mL. Estadiamento: metástases ósseas extensas, sem viscerais. Fit para intensificação.",
+      "question": "Considerando evidências atuais para mCSPC, qual opção é INCORRETA ou MENOS indicada como tratamento inicial?",
+      "options": [
+        "ADT + docetaxel + darolutamida",
+        "ADT + docetaxel",
+        "ADT + abiraterona + prednisona",
+        "ADT isolada, sem intensificação"
+      ],
+      "correctIndex": 3,
+      "explanation": "Em mCSPC (especialmente alto volume e ECOG bom), intensificação com docetaxel e/ou ARSI melhora sobrevida; ADT isolada costuma ser subótima."
+    },
+    {
+      "id": "q2",
+      "topic": "Próstata – mCSPC",
+      "difficulty": "medium",
+      "vignette": "Paciente 71 anos, mCSPC alto volume, inicia ADT e docetaxel. Tem histórico de insuficiência cardíaca com FE 35% e internações recentes.",
+      "question": "Qual intensificação é MENOS indicada pelo perfil de risco/efeitos adversos, exigindo maior cautela individualizada?",
+      "options": [
+        "Adicionar abiraterona + prednisona",
+        "Adicionar darolutamida",
+        "Adicionar enzalutamida",
+        "Manter ADT + docetaxel (sem ARSI) por enquanto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abiraterona pode piorar retenção hídrica, hipertensão e hipocalemia (efeitos mineralocorticoides), o que exige grande cautela em IC descompensada."
+    },
+    {
+      "id": "q3",
+      "topic": "Próstata – mCSPC",
+      "difficulty": "easy",
+      "vignette": "Homem 63 anos, mCSPC, dor óssea moderada. Inicia ADT hoje e receberá docetaxel em 1–2 semanas.",
+      "question": "Qual medida é MAIS apropriada para reduzir risco de flare clínico ao iniciar bloqueio androgênico com agonista de LHRH?",
+      "options": [
+        "Iniciar antiandrogênio de 1ª geração por curto período (ex.: bicalutamida) se usar agonista",
+        "Suspender qualquer analgesia até após o primeiro ciclo de quimio",
+        "Esperar 4–6 semanas para iniciar ADT e começar direto docetaxel",
+        "Evitar qualquer forma de castração e usar apenas ARSI isolado"
+      ],
+      "correctIndex": 0,
+      "explanation": "Com agonista de LHRH, pode haver flare inicial; um antiandrogênio por curto período ou usar antagonista reduz risco clínico em casos sintomáticos."
+    },
+    {
+      "id": "q4",
+      "topic": "Próstata – mCRPC",
+      "difficulty": "medium",
+      "vignette": "Homem 74 anos, mCRPC com metástases ósseas, sem viscerais. Em progressão após abiraterona. ECOG 1. PSMA PET positivo difuso; função renal ok; hemograma ok.",
+      "question": "Qual estratégia é MAIS apropriada como próxima linha considerando opção alvo-radioligante e perfil clínico?",
+      "options": [
+        "Considerar terapia com lutécio-PSMA (se elegível conforme critérios usuais e disponibilidade)",
+        "Adicionar finasterida e manter abiraterona indefinidamente",
+        "Suspender ADT definitivamente ao virar resistente",
+        "Trocar abiraterona por bicalutamida como intensificação principal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Em mCRPC PSMA-positivo, após ARSI, terapias como Lu-PSMA podem ser apropriadas em elegíveis; manter ADT é padrão e finasterida/bicalutamida não substituem linhas comprovadas."
+    },
+    {
+      "id": "q5",
+      "topic": "Bexiga – MIBC perioperatório",
+      "difficulty": "medium",
+      "vignette": "Paciente 62 anos, carcinoma urotelial MIBC (cT2), função renal preservada, ECOG 0, candidato à cistectomia radical. Sem metástases.",
+      "question": "Qual conduta é MENOS indicada na abordagem perioperatória padrão para MIBC em paciente elegível a cisplatina?",
+      "options": [
+        "Quimioterapia neoadjuvante baseada em cisplatina seguida de cistectomia",
+        "Cistectomia radical upfront sem discutir neoadjuvância",
+        "Considerar estratégias perioperatórias em protocolos/evidência atual (quando disponíveis)",
+        "Discussão multidisciplinar (uro/onc/radio) antes da decisão final"
+      ],
+      "correctIndex": 1,
+      "explanation": "Em elegíveis a cisplatina, neoadjuvância baseada em cisplatina oferece benefício de sobrevida; pular essa discussão é subótimo."
+    },
+    {
+      "id": "q6",
+      "topic": "Bexiga – mUC 1ª linha",
+      "difficulty": "medium",
+      "vignette": "Paciente 69 anos com carcinoma urotelial metastático (linfonodal e pulmonar), creatinina clearance 35 mL/min, ECOG 1. Não elegível a cisplatina.",
+      "question": "Qual opção é MENOS indicada como 1ª linha padrão em paciente claramente inelegível a cisplatina?",
+      "options": [
+        "Carboplatina + gemcitabina (regime baseado em platina) quando apropriado",
+        "Imunoterapia em cenários selecionados conforme critérios (PD-L1/inelegibilidade) e diretrizes",
+        "Cisplatina em alta dose apesar da função renal comprometida",
+        "Discussão de manutenção com avelumabe após resposta/estabilidade a quimio baseada em platina"
+      ],
+      "correctIndex": 2,
+      "explanation": "ClCr ~35 geralmente torna cisplatina inadequada; forçar cisplatina aumenta risco de toxicidade grave. Estratégias com carbo/gem e manutenção são consideradas em cenários usuais."
+    },
+    {
+      "id": "q7",
+      "topic": "Rim – mRCC 1ª linha",
+      "difficulty": "medium",
+      "vignette": "Homem 58 anos com mRCC de células claras, IMDC intermediário, metástases pulmonares e linfonodais, ECOG 0.",
+      "question": "Qual abordagem é MENOS indicada como escolha padrão de 1ª linha na era atual para mRCC de células claras em paciente intermediário/alto risco?",
+      "options": [
+        "Combinação IO + TKI (ex.: pembrolizumabe + axitinibe ou nivolumabe + cabozantinibe)",
+        "Dupla IO (ex.: nivolumabe + ipilimumabe) em cenários apropriados",
+        "Sunitinibe isolado como padrão universal independente de risco",
+        "Escolha baseada em perfil do paciente, risco, comorbidades e disponibilidade"
+      ],
+      "correctIndex": 2,
+      "explanation": "Embora TKIs antigos existam, o padrão atual para muitos pacientes é IO+TKI ou dupla IO; sunitinibe isolado não é mais padrão universal."
+    },
+    {
+      "id": "q8",
+      "topic": "Próstata – Recidiva bioquímica",
+      "difficulty": "hard",
+      "vignette": "Paciente 67 anos pós-prostatectomia radical pT3a, margens positivas. PSA torna-se detectável e sobe para 0,3 ng/mL com tempo de duplicação curto. Sem metástases em imagem convencional.",
+      "question": "Qual afirmação é MENOS correta sobre radioterapia de salvamento (SRT) e intensificação sistêmica?",
+      "options": [
+        "SRT em PSA baixo tende a ter melhores desfechos do que esperar PSA alto",
+        "Fatores de alto risco podem justificar discutir ADT de curta duração associada à SRT",
+        "Sempre deve-se evitar qualquer imagem avançada antes de SRT",
+        "Decisão deve considerar risco patológico, PSA, PSADT, margens e preferência do paciente"
+      ],
+      "correctIndex": 2,
+      "explanation": "Não é correto dizer que sempre se deve evitar imagem avançada; PSMA PET pode ajudar em cenários selecionados (dependendo do PSA e disponibilidade), sem ser regra absoluta."
+    },
+    {
+      "id": "q9",
+      "topic": "Próstata – Oligometástases",
+      "difficulty": "medium",
+      "vignette": "Homem 64 anos, mCSPC com 3 lesões ósseas em PET PSMA, sem viscerais. ECOG 0. Dor leve localizada em uma lesão.",
+      "question": "Qual opção é MENOS indicada como estratégia global inicial, considerando conceitos atuais de oligometástases?",
+      "options": [
+        "ADT + intensificação sistêmica conforme risco, com discussão de terapia dirigida a metástases (SBRT) em casos selecionados",
+        "SBRT para todas as lesões como única terapia, sem ADT nem intensificação",
+        "Avaliar controle local de lesões sintomáticas com radioterapia",
+        "Decisão individualizada e multidisciplinar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Em mCSPC, tratar apenas com SBRT sem terapia sistêmica é geralmente subótimo; terapia sistêmica continua pilar, com SBRT como complemento em selecionados."
+    },
+    {
+      "id": "q10",
+      "topic": "Bexiga – NMIBC/BCG",
+      "difficulty": "medium",
+      "vignette": "Paciente 73 anos, NMIBC de alto risco, recebeu indução com BCG e apresenta recorrência precoce de alto grau. Sem invasão muscular na reavaliação.",
+      "question": "Qual conduta é MENOS indicada em cenário compatível com BCG-unresponsive (alto risco), dependendo de elegibilidade e preferência?",
+      "options": [
+        "Discutir cistectomia radical como opção curativa padrão em alto risco selecionado",
+        "Considerar alternativas aprovadas/ensaios e terapias intravesicais/locais conforme disponibilidade",
+        "Repetir indefinidamente o mesmo esquema de BCG sem reestratificar risco",
+        "Discussão multidisciplinar e alinhamento de objetivos do paciente"
+      ],
+      "correctIndex": 2,
+      "explanation": "Em BCG-unresponsive de alto risco, insistir indefinidamente no mesmo BCG sem reestratificação costuma ser inadequado; cistectomia ou alternativas devem ser discutidas."
+    }
+  ]
+}

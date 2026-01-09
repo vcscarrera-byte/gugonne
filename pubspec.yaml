@@ -1,0 +1,44 @@
+name: simposio_app
+description: App do simpósio
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^4.3.0
+  cloud_firestore: ^6.1.1
+  firebase_auth: ^6.1.3
+  firebase_storage: ^13.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/schedule.json
+    - assets/quiz.json
+    - assets/brand/gonne_logo.png
+    - assets/brand/logo_gonne2.png
+    - assets/icon/app_icon.png
+    - assets/icon/splash.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#F7F8FA"
+  image: assets/icon/splash.png
+  android: true
+  ios: true
+  web: false
